@@ -10,9 +10,50 @@
         <img class="h-20 w-40" src="images/Gestionnaire des tâches – Logo checklist.png" alt="logo">
     </nav>
 
-    <div class="counts flex justify-between p-16 text-3xl bg-white border rounded-lg">
-        <div class="total">Total : </div>
-        <div class="selcted">Selected : </div>
+    <div class="counts flex justify-between p-8 text-3xl bg-white border rounded-lg m-8">
+        <div class="total ml-20">
+            <span id="total-count" class="block text-center">0</span>
+            <p>Total</p>
+        </div>
+        <div class="selcted mr-20">
+            <span id="total-selected" class="block text-center">0</span>
+            <p>Selected</p>
+        </div>
+    </div>
+
+    <div class="search-bar p-4 m-8 bg-white border rounded-lg">
+        <p class="text-3xl">Rechercher and filter</p>
+        <input class="text-2xl w-full m-2 border border-blue-500 rounded-lg" type="text" placeholder="Search a participant...">
+    </div>
+
+    <div class="add-participant p-8 bg-white border rounded-lg m-8">
+        <p class="text-3xl">Add a participant</p>
+        <div class="infos flex items-center gap-30 p-4">
+            <input class="border border-blue-500 rounded-lg text-2xl" 
+            type="text" placeholder="Full Name">
+
+            <select class="border border-blue-500 rounded-lg text-2xl" id="formation">
+                <option value="non">Select a Formation</option>
+                <option value="fr1">Bureautique</option>
+                <option value="fr2">Web</option>
+                <option value="fr3">Langues</option>
+            </select>
+
+            <input class="border border-blue-500 rounded-lg text-2xl" 
+            type="email" placeholder="Enter Your Email">
+
+            <button id="add" class="p-4 text-2xl border rounded-lg border-green-500 hover:bg-green-300 cursor-pointer ">Add</button>
+
+        </div>
+    </div>
+
+    <div class="list-des-participant bg-white p-8 m-8 border rounded-lg">
+        <p class="text-3xl">Participant List</p>
+        <ul class="text-2xl">
+            <li>p1</li>
+            <li>p2</li>
+            <li>p3</li>
+        </ul>
     </div>
   </body>
 </html>

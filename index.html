@@ -22,38 +22,42 @@
     </div>
 
     <div class="search-bar p-4 m-8 bg-white border rounded-lg">
-        <p class="text-3xl">Rechercher and filter</p>
-        <input class="text-2xl w-full m-2 border border-blue-500 rounded-lg" type="text" placeholder="Search a participant...">
+        <p class="text-3xl m-2">Rechercher and filter</p>
+        <input class="text-2xl w-full m-2 border border-blue-500 rounded-lg p-4" type="text" placeholder="Search a participant...">
+        <div class="categories m-2">
+            <button class="text-2xl border rounded-lg border-green-500 hover:bg-green-300 cursor-pointer m-2 p-2">All</button>
+            <button class="text-2xl border rounded-lg border-green-500 hover:bg-green-300 cursor-pointer m-2 p-2">Bureautique</button>
+            <button class="text-2xl border rounded-lg border-green-500 hover:bg-green-300 cursor-pointer m-2 p-2">Web</button>
+            <button class="text-2xl border rounded-lg border-green-500 hover:bg-green-300 cursor-pointer m-2 p-2">Langues</button>
+        </div>
     </div>
 
     <div class="add-participant p-8 bg-white border rounded-lg m-8">
         <p class="text-3xl">Add a participant</p>
-        <div class="infos flex items-center gap-30 p-4">
-            <input class="border border-blue-500 rounded-lg text-2xl" 
+        <div class="infos flex items-center gap-20 p-4">
+            <input id="name" class="border border-blue-500 rounded-lg text-2xl p-2"
             type="text" placeholder="Full Name">
 
-            <select class="border border-blue-500 rounded-lg text-2xl" id="formation">
-                <option value="non">Select a Formation</option>
+            <select id="formation" class="border border-blue-500 rounded-lg text-2xl p-2">
                 <option value="fr1">Bureautique</option>
                 <option value="fr2">Web</option>
                 <option value="fr3">Langues</option>
             </select>
 
-            <input class="border border-blue-500 rounded-lg text-2xl" 
+            <input id="email" class="border border-blue-500 rounded-lg text-2xl p-2" 
             type="email" placeholder="Enter Your Email">
 
-            <button id="add" class="p-4 text-2xl border rounded-lg border-green-500 hover:bg-green-300 cursor-pointer ">Add</button>
+            <button id="add" class="p-2 text-2xl border rounded-lg border-green-500 hover:bg-green-300 cursor-pointer ">Add</button>
 
         </div>
     </div>
 
     <div class="list-des-participant bg-white p-8 m-8 border rounded-lg">
         <p class="text-3xl">Participant List</p>
-        <ul class="text-2xl">
-            <li>p1</li>
-            <li>p2</li>
-            <li>p3</li>
+        <ul id="liste" class="text-2xl p-2 m-2">
         </ul>
+        <button class="delete text-2xl border rounded-lg border-red-500 hover:bg-red-300 cursor-pointer p-2 m-2">Delete</button>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>
